@@ -14,6 +14,10 @@ Minimal firebase react hooks
 npm install mini-usefirebase
 ```
 
+## API Reference
+
+See [https://github.com/jaycsantos/mini-usefirebase/wiki/globals](https://github.com/jaycsantos/mini-usefirebase/wiki/globals)
+
 ## Usage
 
 ```typescript

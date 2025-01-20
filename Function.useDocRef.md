@@ -4,7 +4,7 @@
 
 > **useDocRef**\<`T`\>(`pathOrRef`: `string` \| `DocumentReference`\<`T`\>, `options`?: [`RefOptions`](../wiki/Interface.RefOptions)\<`T`\>): `DocumentReference`\<`T`\>
 
-Defined in: [src/firestore/useDocRef.ts:42](https://github.com/jaycsantos/useFirebase/blob/d03526277268cb3bd514d96d527e1fbf246e90a8/src/firestore/useDocRef.ts#L42)
+Defined in: [src/firestore/useDocRef.ts:42](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/firestore/useDocRef.ts#L42)
 
 A custom hook for creating and memoizing Firestore DocumentReferences.
 

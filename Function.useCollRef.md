@@ -4,7 +4,7 @@
 
 > **useCollRef**\<`T`\>(`refOrName`: `string` \| `Query`, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: [`RefOptions`](../wiki/Interface.RefOptions)\<`T`\>): `Query`\<`T`\>
 
-Defined in: [src/firestore/useCollRef.ts:45](https://github.com/jaycsantos/useFirebase/blob/d03526277268cb3bd514d96d527e1fbf246e90a8/src/firestore/useCollRef.ts#L45)
+Defined in: [src/firestore/useCollRef.ts:45](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/firestore/useCollRef.ts#L45)
 
 A React hook that creates and memoizes a Firestore collection reference with query constraints.
 
