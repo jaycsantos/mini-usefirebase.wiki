@@ -1,0 +1,95 @@
+[mini-usefirebase](../wiki/globals) / useColl
+
+# Function: useColl()
+
+> **useColl**\<`T`\>(`pathOrQuery`: `string` \| `Query`, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: [`RefOptions`](../wiki/Interface.RefOptions)\<`T`\>): [`RefResult`](../wiki/Interface.RefResult)\<`T`[], `QuerySnapshot`\<`T`\>\>
+
+Defined in: [src/firestore/useColl.ts:86](https://github.com/jaycsantos/useFirebase/blob/d03526277268cb3bd514d96d527e1fbf246e90a8/src/firestore/useColl.ts#L86)
+
+Hook to fetch or subscribe to a Firestore collection or Query.
+
+Internally uses [useCollRef](../wiki/Function.useCollRef) to memoize the Query reference.
+
+## Type Parameters
+
+| Type Parameter | Default type   | Description                                    |
+| -------------- | -------------- | ---------------------------------------------- |
+| `T`            | `DocumentData` | The type of document data if converter is used |
+
+## Parameters
+
+| Parameter      | Type                                           | Description                                 |
+| -------------- | ---------------------------------------------- | ------------------------------------------- |
+| `pathOrQuery`  | `string` \| `Query`                            | Collection path string or a Firestore Query |
+| `constraints`? | `QueryConstraint` \| `QueryConstraint`[]       | Single or an array of query constraints     |
+| `options`?     | [`RefOptions`](../wiki/Interface.RefOptions)\<`T`\> | Hook options                                |
+
+## Returns
+
+[`RefResult`](../wiki/Interface.RefResult)\<`T`[], `QuerySnapshot`\<`T`\>\>
+
+Object containing:
+
+- `snapshot` - The Firestore QuerySnapshot
+- `data` - Array of document data
+- `isLoading` - Loading state
+- `error` - Any error that occurred
+- `retry()` - A function to retry the operation
+
+## Example
+
+Basic usage with collection name, gets all documents from collection
+
+```typescript
+const { data, isLoading } = useColl('users');
+```
+
+With query constraints
+
+```typescript
+const { data, isLoading } = useColl('users', [where('age', '>', 18)]);
+```
+
+With options
+
+```typescript
+const options = { cache: RefCache.oneCacheAndServer };
+const { data, isLoading } = useColl('users', [where('height', '>', 160)], options);
+```
+
+With separate memoized query object
+
+```typescript
+const queryRef = useCollRef('users');
+const { data, isLoading } = useColl(queryRef, [where('age', '>', 18)]);
+```
+
+Refetching the data
+
+```typescript
+function MyComponent({firebaseApp}) {
+  const options = { cache: RefCache.one };
+  const { snapshot, isLoading, retry } = useColl('users', [where('height', '>', 160)], options);
+  // ...
+  return <button onClick={retry} disabled={isLoading}>Refresh</button>;
+}
+```
+
+If you did not use [FirebaseAppContext](../wiki/Function.FirebaseAppContext) you need to pass the Firebase app instance or
+a Firestore instance in the options.
+
+```typescript
+function MyComponent({ firebaseApp }) {
+  const options = {
+    app: firebaseApp, // either app
+    db: getFirestore(firebaseApp), // or db
+  };
+  const result = useColl('users', [where('verified', '==', true)], options);
+  //...
+}
+```
+
+## See
+
+- [useCollRef](../wiki/Function.useCollRef)
+- [useDoc](../wiki/Function.useDoc)
