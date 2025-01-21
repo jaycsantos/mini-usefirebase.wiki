@@ -1,4 +1,4 @@
-# mini-usefirebase v0.1.4
+# mini-usefirebase v0.2.0
 
 ## Firebase
 
@@ -9,6 +9,15 @@
 ### React.Context
 
 - [FirebaseAppContext](../wiki/Function.FirebaseAppContext)
+
+## Authentication
+
+### Hooks
+
+- [useAuth](../wiki/Function.useAuth)
+- [useAuthCallback](../wiki/Function.useAuthCallback)
+- [useAuthState](../wiki/Function.useAuthState)
+- [useAuthUserCallback](../wiki/Function.useAuthUserCallback)
 
 ## Firestore
 

@@ -2,9 +2,9 @@
 
 # Function: useColl()
 
-> **useColl**\<`T`\>(`pathOrQuery`: `string` \| `Query`, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: [`RefOptions`](../wiki/Interface.RefOptions)\<`T`\>): [`RefResult`](../wiki/Interface.RefResult)\<`T`[], `QuerySnapshot`\<`T`\>\>
+> **useColl**\<`T`\>(`pathOrQuery`: `string` \| `Query`, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): [`RefResult`](../wiki/Interface.RefResult)\<`T`[], `QuerySnapshot`\<`T`\>\>
 
-Defined in: [src/firestore/useColl.ts:86](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/firestore/useColl.ts#L86)
+Defined in: [src/firestore/useColl.ts:87](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/firestore/useColl.ts#L87)
 
 Hook to fetch or subscribe to a Firestore collection or Query.
 
@@ -18,11 +18,15 @@ Internally uses [useCollRef](../wiki/Function.useCollRef) to memoize the Query r
 
 ## Parameters
 
-| Parameter      | Type                                           | Description                                 |
-| -------------- | ---------------------------------------------- | ------------------------------------------- |
-| `pathOrQuery`  | `string` \| `Query`                            | Collection path string or a Firestore Query |
-| `constraints`? | `QueryConstraint` \| `QueryConstraint`[]       | Single or an array of query constraints     |
-| `options`?     | [`RefOptions`](../wiki/Interface.RefOptions)\<`T`\> | Hook options                                |
+| Parameter            | Type                                                                                                                                         | Description                                                                                  |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `pathOrQuery`        | `string` \| `Query`                                                                                                                          | Collection path string or a Firestore Query                                                  |
+| `constraints`?       | `QueryConstraint` \| `QueryConstraint`[]                                                                                                     | Single or an array of query constraints                                                      |
+| `options`?           | \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \} | Hook options                                                                                 |
+| `options.app`?       | `FirebaseApp`                                                                                                                                | The Firebase application instance                                                            |
+| `options.cache`?     | [`RefCache`](../wiki/Enumeration.RefCache)                                                                                                        | The cache strategy to use for listening or fetching Firestore data. Defaults to "liveServer" |
+| `options.converter`? | `FirestoreDataConverter`\<`T`\>                                                                                                              | Data converter for the document reference.                                                   |
+| `options.db`?        | `Firestore`                                                                                                                                  | The Firestore instance                                                                       |
 
 ## Returns
 
@@ -64,7 +68,8 @@ const queryRef = useCollRef('users');
 const { data, isLoading } = useColl(queryRef, [where('age', '>', 18)]);
 ```
 
-Refetching the data
+Refetching will use old stale data while loading. You can use isLoading to determine
+if a new data is potentially incoming.
 
 ```typescript
 function MyComponent({firebaseApp}) {

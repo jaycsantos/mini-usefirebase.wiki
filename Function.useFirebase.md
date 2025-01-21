@@ -2,7 +2,7 @@
 
 # Function: useFirebase()
 
-> **useFirebase**(): () => `FirebaseApp`
+> **useFirebase**(): () => `FirebaseApp` \| `undefined`
 
 Defined in: [src/useFirebase.ts:80](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/useFirebase.ts#L80)
 
@@ -19,7 +19,7 @@ A function that returns the Firebase app instance.
 
 ### Returns
 
-`FirebaseApp`
+`FirebaseApp` \| `undefined`
 
 ## Throws
 

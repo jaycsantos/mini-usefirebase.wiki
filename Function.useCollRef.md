@@ -2,7 +2,7 @@
 
 # Function: useCollRef()
 
-> **useCollRef**\<`T`\>(`refOrName`: `string` \| `Query`, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: [`RefOptions`](../wiki/Interface.RefOptions)\<`T`\>): `Query`\<`T`\>
+> **useCollRef**\<`T`\>(`refOrName`: `string` \| `Query`, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): `Query`\<`T`\>
 
 Defined in: [src/firestore/useCollRef.ts:45](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/firestore/useCollRef.ts#L45)
 
@@ -16,11 +16,15 @@ A React hook that creates and memoizes a Firestore collection reference with que
 
 ## Parameters
 
-| Parameter      | Type                                           | Description                                 |
-| -------------- | ---------------------------------------------- | ------------------------------------------- |
-| `refOrName`    | `string` \| `Query`                            | Collection path string or a Firestore Query |
-| `constraints`? | `QueryConstraint` \| `QueryConstraint`[]       | Single or an array of query constraints     |
-| `options`?     | [`RefOptions`](../wiki/Interface.RefOptions)\<`T`\> | Hook options                                |
+| Parameter            | Type                                                                                                                                         | Description                                                                                  |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `refOrName`          | `string` \| `Query`                                                                                                                          | Collection path string or a Firestore Query                                                  |
+| `constraints`?       | `QueryConstraint` \| `QueryConstraint`[]                                                                                                     | Single or an array of query constraints                                                      |
+| `options`?           | \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \} | Hook options                                                                                 |
+| `options.app`?       | `FirebaseApp`                                                                                                                                | The Firebase application instance                                                            |
+| `options.cache`?     | [`RefCache`](../wiki/Enumeration.RefCache)                                                                                                        | The cache strategy to use for listening or fetching Firestore data. Defaults to "liveServer" |
+| `options.converter`? | `FirestoreDataConverter`\<`T`\>                                                                                                              | Data converter for the document reference.                                                   |
+| `options.db`?        | `Firestore`                                                                                                                                  | The Firestore instance                                                                       |
 
 ## Returns
 

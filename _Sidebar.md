@@ -5,6 +5,13 @@
 - [FirebaseAppContext](../wiki/Function.FirebaseAppContext)
 - [useFirebase](../wiki/Function.useFirebase)
 
+### Authentication
+
+- [useAuth](../wiki/Function.useAuth)
+- [useAuthCallback](../wiki/Function.useAuthCallback)
+- [useAuthState](../wiki/Function.useAuthState)
+- [useAuthUserCallback](../wiki/Function.useAuthUserCallback)
+
 ### Firestore
 
 - [RefCache](../wiki/Enumeration.RefCache)
