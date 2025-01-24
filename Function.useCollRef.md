@@ -2,9 +2,9 @@
 
 # Function: useCollRef()
 
-> **useCollRef**\<`T`\>(`refOrName`: `string` \| `Query`, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): `Query`\<`T`\>
+> **useCollRef**\<`T`, `R`\>(`refOrName`: `string` \| `Query`\<`R`\>, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): `Query`\<`T`\>
 
-Defined in: [src/firestore/useCollRef.ts:45](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/firestore/useCollRef.ts#L45)
+Defined in: [src/firestore/useCollRef.ts:44](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/firestore/useCollRef.ts#L44)
 
 A React hook that creates and memoizes a Firestore collection reference with query constraints.
 
@@ -13,12 +13,13 @@ A React hook that creates and memoizes a Firestore collection reference with que
 | Type Parameter | Default type   | Description                                                                      |
 | -------------- | -------------- | -------------------------------------------------------------------------------- |
 | `T`            | `DocumentData` | The type of document data. Defaults to DocumentData if no converter is provided. |
+| `R`            | `DocumentData` | -                                                                                |
 
 ## Parameters
 
 | Parameter            | Type                                                                                                                                         | Description                                                                                  |
 | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| `refOrName`          | `string` \| `Query`                                                                                                                          | Collection path string or a Firestore Query                                                  |
+| `refOrName`          | `string` \| `Query`\<`R`\>                                                                                                                   | Collection path string or a Firestore Query                                                  |
 | `constraints`?       | `QueryConstraint` \| `QueryConstraint`[]                                                                                                     | Single or an array of query constraints                                                      |
 | `options`?           | \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \} | Hook options                                                                                 |
 | `options.app`?       | `FirebaseApp`                                                                                                                                | The Firebase application instance                                                            |

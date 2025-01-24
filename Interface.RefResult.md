@@ -2,7 +2,7 @@
 
 # Interface: RefResult\<T, S\>
 
-Defined in: [src/firestore/types.ts:100](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/firestore/types.ts#L100)
+Defined in: [src/firestore/types.ts:100](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/firestore/types.ts#L100)
 
 Result object for Firestore operations.
 FirestoreResult<T, S>
@@ -18,8 +18,8 @@ FirestoreResult<T, S>
 
 | Property                           | Type              | Description                                                                          | Defined in                                                                                                                                             |
 | ---------------------------------- | ----------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <a id="data"></a> `data?`          | `T`               | The document data                                                                    | [src/firestore/types.ts:103](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/firestore/types.ts#L103) |
-| <a id="error"></a> `error`         | `null` \| `Error` | Any error that occurred during the operation.                                        | src/common/types.ts:32                                                                                                                                 |
-| <a id="isloading"></a> `isLoading` | `boolean`         | Whether the operation is currently loading.                                          | src/common/types.ts:30                                                                                                                                 |
-| <a id="retry"></a> `retry`         | () => `void`      | Forces the operation to retry. Clears any previous error and sets isLoading to true. | src/common/types.ts:46                                                                                                                                 |
-| <a id="snapshot"></a> `snapshot`   | `null` \| `S`     | The Firestore snapshot                                                               | [src/firestore/types.ts:105](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/firestore/types.ts#L105) |
+| <a id="data"></a> `data?`          | `T`               | The document data                                                                    | [src/firestore/types.ts:103](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/firestore/types.ts#L103) |
+| <a id="error"></a> `error`         | `null` \| `Error` | Any error that occurred during the operation.                                        | [src/common/types.ts:32](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/common/types.ts#L32)         |
+| <a id="isloading"></a> `isLoading` | `boolean`         | Whether the operation is currently loading.                                          | [src/common/types.ts:30](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/common/types.ts#L30)         |
+| <a id="retry"></a> `retry`         | () => `void`      | Forces the operation to retry. Clears any previous error and sets isLoading to true. | [src/common/types.ts:46](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/common/types.ts#L46)         |
+| <a id="snapshot"></a> `snapshot`   | `null` \| `S`     | The Firestore snapshot                                                               | [src/firestore/types.ts:105](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/firestore/types.ts#L105) |

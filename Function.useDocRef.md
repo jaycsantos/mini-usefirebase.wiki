@@ -2,9 +2,9 @@
 
 # Function: useDocRef()
 
-> **useDocRef**\<`T`\>(`pathOrRef`: `string` \| `DocumentReference`\<`T`\>, `options`?: \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): `DocumentReference`\<`T`\>
+> **useDocRef**\<`T`, `R`\>(`pathOrRef`: `string` \| `DocumentReference`\<`R`\>, `options`?: \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): `DocumentReference`\<`T`\>
 
-Defined in: [src/firestore/useDocRef.ts:42](https://github.com/jaycsantos/mini-usefirebase/blob/0b98db0544f0e73b3d5e4dc2f0eb4d5b6fd79e2c/src/firestore/useDocRef.ts#L42)
+Defined in: [src/firestore/useDocRef.ts:42](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/firestore/useDocRef.ts#L42)
 
 A custom hook for creating and memoizing Firestore DocumentReferences.
 
@@ -18,12 +18,13 @@ This hook can be used in two ways:
 | Type Parameter | Default type   | Description                                                              |
 | -------------- | -------------- | ------------------------------------------------------------------------ |
 | `T`            | `DocumentData` | The type of document data if converter is used, defaults to DocumentData |
+| `R`            | `DocumentData` | -                                                                        |
 
 ## Parameters
 
 | Parameter            | Type                                                                                                                                         | Description                                                                                  |
 | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| `pathOrRef`          | `string` \| `DocumentReference`\<`T`\>                                                                                                       | String path to the document or a DocumentReference                                           |
+| `pathOrRef`          | `string` \| `DocumentReference`\<`R`\>                                                                                                       | String path to the document or a DocumentReference                                           |
 | `options`?           | \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \} | Hook options                                                                                 |
 | `options.app`?       | `FirebaseApp`                                                                                                                                | The Firebase application instance                                                            |
 | `options.cache`?     | [`RefCache`](../wiki/Enumeration.RefCache)                                                                                                        | The cache strategy to use for listening or fetching Firestore data. Defaults to "liveServer" |
