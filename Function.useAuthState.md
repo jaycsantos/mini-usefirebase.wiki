@@ -2,7 +2,7 @@
 
 # Function: useAuthState()
 
-> **useAuthState**(`options`?: \{ `app`: `FirebaseApp`; `auth`: `Auth`; `onChange`: (`user`: `null` \| `User`) => `void` \| `Promise`\<`void`\>; \}): `AsyncUser`
+> **useAuthState**(`options`?: \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; `onChange`: (`user`: `null` \| `User`) => `void` \| `Promise`\<`void`\>; \}): `AsyncUser`
 
 Defined in: [src/authentication/useAuthState.ts:37](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/authentication/useAuthState.ts#L37)
 
@@ -13,12 +13,12 @@ loading state, and any authentication errors that occur.
 
 ## Parameters
 
-| Parameter           | Type                                                                                                                 | Description                          |
-| ------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
-| `options`?          | \{ `app`: `FirebaseApp`; `auth`: `Auth`; `onChange`: (`user`: `null` \| `User`) => `void` \| `Promise`\<`void`\>; \} | auth options                         |
-| `options.app`?      | `FirebaseApp`                                                                                                        | The Firebase application instance    |
-| `options.auth`?     | `Auth`                                                                                                               | -                                    |
-| `options.onChange`? | (`user`: `null` \| `User`) => `void` \| `Promise`\<`void`\>                                                          | callback when the auth state changes |
+| Parameter           | Type                                                                                                                             | Description                                          |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| `options`?          | \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; `onChange`: (`user`: `null` \| `User`) => `void` \| `Promise`\<`void`\>; \} | auth options                                         |
+| `options.app`?      | `string` \| `FirebaseApp`                                                                                                        | The Firebase application instance or name of the app |
+| `options.auth`?     | `Auth`                                                                                                                           | -                                                    |
+| `options.onChange`? | (`user`: `null` \| `User`) => `void` \| `Promise`\<`void`\>                                                                      | callback when the auth state changes                 |
 
 ## Returns
 

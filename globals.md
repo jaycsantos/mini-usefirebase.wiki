@@ -1,4 +1,4 @@
-# mini-usefirebase v0.2.1
+# mini-usefirebase v0.3.0
 
 ## Firebase
 
@@ -35,3 +35,7 @@
 - [RefCache](../wiki/Enumeration.RefCache)
 - [RefOptions](../wiki/Interface.RefOptions)
 - [RefResult](../wiki/Interface.RefResult)
+
+## Functions
+
+- [useSnapshot](../wiki/Function.useSnapshot)

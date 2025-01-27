@@ -2,7 +2,7 @@
 
 # Function: useAuthUserCallback()
 
-> **useAuthUserCallback**\<`R`, `A`\>(`callback`: (`user`: `User`, ...`args`: `A`) => `R` \| `PromiseLike`\<`R`\>, `options`?: \{ `app`: `FirebaseApp`; `auth`: `Auth`; `onResult`: (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`; \}): \{ `error`: `null` \| `Error`; `invoke`: (...`args`: `A`) => `void`; `isLoading`: `boolean`; `result`: `null` \| `R`; \}
+> **useAuthUserCallback**\<`R`, `A`\>(`callback`: (`user`: `User`, ...`args`: `A`) => `R` \| `PromiseLike`\<`R`\>, `options`?: \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; `onResult`: (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`; \}): \{ `error`: `null` \| `Error`; `invoke`: (...`args`: `A`) => `void`; `isLoading`: `boolean`; `result`: `null` \| `R`; \}
 
 Defined in: [src/authentication/useAuthUserCallback.ts:54](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/authentication/useAuthUserCallback.ts#L54)
 
@@ -20,13 +20,13 @@ See [firebase documentation](https://firebase.google.com/docs/reference/js/auth#
 
 ## Parameters
 
-| Parameter           | Type                                                                                                                   | Description                                                                                                |
-| ------------------- | ---------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| `callback`          | (`user`: `User`, ...`args`: `A`) => `R` \| `PromiseLike`\<`R`\>                                                        | A function that takes Firebase Auth User instance and additional arguments, and returns a promise or value |
-| `options`?          | \{ `app`: `FirebaseApp`; `auth`: `Auth`; `onResult`: (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`; \} | auth options                                                                                               |
-| `options.app`?      | `FirebaseApp`                                                                                                          | The Firebase application instance                                                                          |
-| `options.auth`?     | `Auth`                                                                                                                 | -                                                                                                          |
-| `options.onResult`? | (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`                                                          | Callback when the operation completes                                                                      |
+| Parameter           | Type                                                                                                                               | Description                                                                                                |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `callback`          | (`user`: `User`, ...`args`: `A`) => `R` \| `PromiseLike`\<`R`\>                                                                    | A function that takes Firebase Auth User instance and additional arguments, and returns a promise or value |
+| `options`?          | \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; `onResult`: (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`; \} | auth options                                                                                               |
+| `options.app`?      | `string` \| `FirebaseApp`                                                                                                          | The Firebase application instance or name of the app                                                       |
+| `options.auth`?     | `Auth`                                                                                                                             | -                                                                                                          |
+| `options.onResult`? | (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`                                                                      | Callback when the operation completes                                                                      |
 
 ## Returns
 

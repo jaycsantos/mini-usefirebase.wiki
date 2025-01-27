@@ -2,7 +2,7 @@
 
 # Function: useCollRef()
 
-> **useCollRef**\<`T`, `R`\>(`refOrName`: `string` \| `Query`\<`R`\>, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): `Query`\<`T`\>
+> **useCollRef**\<`T`, `R`\>(`refOrName`: `string` \| `Query`\<`R`\>, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: \{ `app`: `string` \| `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): `Query`\<`T`\>
 
 Defined in: [src/firestore/useCollRef.ts:44](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/firestore/useCollRef.ts#L44)
 
@@ -17,15 +17,15 @@ A React hook that creates and memoizes a Firestore collection reference with que
 
 ## Parameters
 
-| Parameter            | Type                                                                                                                                         | Description                                                                                  |
-| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| `refOrName`          | `string` \| `Query`\<`R`\>                                                                                                                   | Collection path string or a Firestore Query                                                  |
-| `constraints`?       | `QueryConstraint` \| `QueryConstraint`[]                                                                                                     | Single or an array of query constraints                                                      |
-| `options`?           | \{ `app`: `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \} | Hook options                                                                                 |
-| `options.app`?       | `FirebaseApp`                                                                                                                                | The Firebase application instance                                                            |
-| `options.cache`?     | [`RefCache`](../wiki/Enumeration.RefCache)                                                                                                        | The cache strategy to use for listening or fetching Firestore data. Defaults to "liveServer" |
-| `options.converter`? | `FirestoreDataConverter`\<`T`\>                                                                                                              | Data converter for the document reference.                                                   |
-| `options.db`?        | `Firestore`                                                                                                                                  | The Firestore instance                                                                       |
+| Parameter            | Type                                                                                                                                                     | Description                                                                                  |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `refOrName`          | `string` \| `Query`\<`R`\>                                                                                                                               | Collection path string or a Firestore Query or Collection instance                           |
+| `constraints`?       | `QueryConstraint` \| `QueryConstraint`[]                                                                                                                 | Single or an array of query constraints                                                      |
+| `options`?           | \{ `app`: `string` \| `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \} | Hook options                                                                                 |
+| `options.app`?       | `string` \| `FirebaseApp`                                                                                                                                | The Firebase application instance or name of the app                                         |
+| `options.cache`?     | [`RefCache`](../wiki/Enumeration.RefCache)                                                                                                                    | The cache strategy to use for listening or fetching Firestore data. Defaults to "liveServer" |
+| `options.converter`? | `FirestoreDataConverter`\<`T`\>                                                                                                                          | Data converter for the document reference.                                                   |
+| `options.db`?        | `Firestore`                                                                                                                                              | The Firestore instance                                                                       |
 
 ## Returns
 

@@ -2,43 +2,43 @@
 
 # Function: useAuth()
 
-> **useAuth**(`options`?: \{ `app`: `FirebaseApp`; \}): () => `Auth`
+> **useAuth**(`options`?: \{ `app`: `string` \| `FirebaseApp`; \}): `Auth`
 
-Defined in: [src/authentication/useAuth.ts:32](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/authentication/useAuth.ts#L32)
+Defined in: [src/authentication/useAuth.ts:35](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/authentication/useAuth.ts#L35)
 
 A hook that provides access to Firebase Authentication.
 
 ## Parameters
 
-| Parameter      | Type                        | Description                                                            |
-| -------------- | --------------------------- | ---------------------------------------------------------------------- |
-| `options`?     | \{ `app`: `FirebaseApp`; \} | Optional configuration object that can include a Firebase App instance |
-| `options.app`? | `FirebaseApp`               | The Firebase application instance                                      |
+| Parameter      | Type                                    | Description                                                            |
+| -------------- | --------------------------------------- | ---------------------------------------------------------------------- |
+| `options`?     | \{ `app`: `string` \| `FirebaseApp`; \} | Optional configuration object that can include a Firebase App instance |
+| `options.app`? | `string` \| `FirebaseApp`               | The Firebase application instance or name of the app                   |
 
 ## Returns
 
-`Function`
+`Auth`
 
 A function that returns the Firebase Auth instance
-
-### Returns
-
-`Auth`
 
 ## Example
 
 ```typescript
-const getAuth = useAuth();
-const auth = getAuth();
+const auth = useAuth();
+console.log(auth.currentUser);
 ```
 
 With custom Firebase app
 
 ```typescript
-const customApp = initializeApp({ ... });
-const getAuth = useAuth({ app: customApp });
-const auth = getAuth();
+const app = initializeApp({ ... });
+const auth = useAuth({ app });
+console.log(auth.currentUser);
 ```
+
+## Remarks
+
+uses useFirebase hook to resolve the firebase app instance
 
 ## See
 

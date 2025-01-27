@@ -2,24 +2,27 @@
 
 # Function: useFirebase()
 
-> **useFirebase**(): () => `FirebaseApp` \| `undefined`
+> **useFirebase**(`options`?: \{ `app`: `string` \| `FirebaseApp`; \}): `FirebaseApp` \| `undefined`
 
-Defined in: [src/useFirebase.ts:80](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/useFirebase.ts#L80)
+Defined in: [src/useFirebase.ts:83](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/useFirebase.ts#L83)
 
 A custom hook that provides access to the Firebase application context.
 This hook must be used within a component that is wrapped by a FirebaseAppContext.Provider.
 
 This is used as fallback for firebase hooks if app is not explicitly provided.
 
+## Parameters
+
+| Parameter      | Type                                    | Description                                          |
+| -------------- | --------------------------------------- | ---------------------------------------------------- |
+| `options`?     | \{ `app`: `string` \| `FirebaseApp`; \} | Optional configuration object                        |
+| `options.app`? | `string` \| `FirebaseApp`               | The Firebase application instance or name of the app |
+
 ## Returns
 
-`Function`
+`FirebaseApp` \| `undefined`
 
 A function that returns the Firebase app instance.
-
-### Returns
-
-`FirebaseApp` \| `undefined`
 
 ## Throws
 
