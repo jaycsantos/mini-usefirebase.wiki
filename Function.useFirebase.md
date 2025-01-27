@@ -4,7 +4,7 @@
 
 > **useFirebase**(`options`?: \{ `app`: `string` \| `FirebaseApp`; \}): `FirebaseApp` \| `undefined`
 
-Defined in: [src/useFirebase.ts:83](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/useFirebase.ts#L83)
+Defined in: [src/useFirebase.ts:83](https://github.com/jaycsantos/mini-usefirebase/blob/56242b40058a5f59fdd04c9e077dd6d913734627/src/useFirebase.ts#L83)
 
 A custom hook that provides access to the Firebase application context.
 This hook must be used within a component that is wrapped by a FirebaseAppContext.Provider.

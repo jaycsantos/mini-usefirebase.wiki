@@ -23,7 +23,4 @@
 - [useDoc](../wiki/Function.useDoc)
 - [useDocRef](../wiki/Function.useDocRef)
 - [useFirestore](../wiki/Function.useFirestore)
-
-### Functions
-
 - [useSnapshot](../wiki/Function.useSnapshot)

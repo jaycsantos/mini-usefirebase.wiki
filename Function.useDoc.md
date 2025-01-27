@@ -4,7 +4,7 @@
 
 > **useDoc**\<`T`, `R`\>(`pathOrRef`: `string` \| `DocumentReference`\<`R`\>, `options`?: \{ `app`: `string` \| `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): [`RefResult`](../wiki/Interface.RefResult)\<`T`, `DocumentSnapshot`\<`T`\>\>
 
-Defined in: [src/firestore/useDoc.ts:59](https://github.com/jaycsantos/mini-usefirebase/blob/909ea4afd0624c2c72fd2a8611349ffa5b1cbf55/src/firestore/useDoc.ts#L59)
+Defined in: [src/firestore/useDoc.ts:59](https://github.com/jaycsantos/mini-usefirebase/blob/56242b40058a5f59fdd04c9e077dd6d913734627/src/firestore/useDoc.ts#L59)
 
 Hook to fetch or subscribe to a Firestore document.
 

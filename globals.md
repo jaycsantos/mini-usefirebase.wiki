@@ -29,13 +29,10 @@
 - [useDoc](../wiki/Function.useDoc)
 - [useDocRef](../wiki/Function.useDocRef)
 - [useFirestore](../wiki/Function.useFirestore)
+- [useSnapshot](../wiki/Function.useSnapshot)
 
 ### Interfaces
 
 - [RefCache](../wiki/Enumeration.RefCache)
 - [RefOptions](../wiki/Interface.RefOptions)
 - [RefResult](../wiki/Interface.RefResult)
-
-## Functions
-
-- [useSnapshot](../wiki/Function.useSnapshot)
