@@ -4,7 +4,7 @@
 
 > **useAuthCallback**\<`R`, `A`\>(`callback`: (`auth`: `Auth`, ...`args`: `A`) => `R` \| `PromiseLike`\<`R`\>, `options`?: \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; `onResult`: (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`; \}): \{ `error`: `null` \| `Error`; `invoke`: (...`args`: `A`) => `void`; `isLoading`: `boolean`; `result`: `null` \| `R`; \}
 
-Defined in: [src/authentication/useAuthCallback.ts:54](https://github.com/jaycsantos/mini-usefirebase/blob/56242b40058a5f59fdd04c9e077dd6d913734627/src/authentication/useAuthCallback.ts#L54)
+Defined in: [src/authentication/useAuthCallback.ts:56](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/authentication/useAuthCallback.ts#L56)
 
 A hook that wraps Firebase Auth operations with state management and error handling.
 
@@ -20,13 +20,13 @@ See [firebase documentation](https://firebase.google.com/docs/reference/js/auth.
 
 ## Parameters
 
-| Parameter           | Type                                                                                                                               | Description                                                                                                         |
-| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| `callback`          | (`auth`: `Auth`, ...`args`: `A`) => `R` \| `PromiseLike`\<`R`\>                                                                    | A function that takes Firebase Auth instance and additional arguments, and can be void or return a promise or value |
-| `options`?          | \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; `onResult`: (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`; \} | auth options                                                                                                        |
-| `options.app`?      | `string` \| `FirebaseApp`                                                                                                          | The Firebase application instance or name of the app                                                                |
-| `options.auth`?     | `Auth`                                                                                                                             | -                                                                                                                   |
-| `options.onResult`? | (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`                                                                      | Callback when the operation completes                                                                               |
+| Parameter           | Type                                                                                                                               | Description                                                                                                    |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| `callback`          | (`auth`: `Auth`, ...`args`: `A`) => `R` \| `PromiseLike`\<`R`\>                                                                    | A function that takes Firebase Auth instance and additional arguments, and can return a promise, value or void |
+| `options`?          | \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; `onResult`: (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`; \} |                                                                                                                |
+| `options.app`?      | `string` \| `FirebaseApp`                                                                                                          | Firebase App instance or app name                                                                              |
+| `options.auth`?     | `Auth`                                                                                                                             | Auth instance                                                                                                  |
+| `options.onResult`? | (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`                                                                      | Callback when the operation completes                                                                          |
 
 ## Returns
 
@@ -41,10 +41,10 @@ An object containing:
 
 | Name                               | Type                       | Default value | Defined in                                                                                                                                                                         |
 | ---------------------------------- | -------------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <a id="error"></a> `error`         | `null` \| `Error`          | -             | [src/authentication/useAuthCallback.ts:82](https://github.com/jaycsantos/mini-usefirebase/blob/56242b40058a5f59fdd04c9e077dd6d913734627/src/authentication/useAuthCallback.ts#L82) |
-| <a id="invoke"></a> `invoke`       | (...`args`: `A`) => `void` | -             | [src/authentication/useAuthCallback.ts:79](https://github.com/jaycsantos/mini-usefirebase/blob/56242b40058a5f59fdd04c9e077dd6d913734627/src/authentication/useAuthCallback.ts#L79) |
-| <a id="isloading"></a> `isLoading` | `boolean`                  | -             | [src/authentication/useAuthCallback.ts:81](https://github.com/jaycsantos/mini-usefirebase/blob/56242b40058a5f59fdd04c9e077dd6d913734627/src/authentication/useAuthCallback.ts#L81) |
-| <a id="result"></a> `result`       | `null` \| `R`              | value         | [src/authentication/useAuthCallback.ts:80](https://github.com/jaycsantos/mini-usefirebase/blob/56242b40058a5f59fdd04c9e077dd6d913734627/src/authentication/useAuthCallback.ts#L80) |
+| <a id="error"></a> `error`         | `null` \| `Error`          | -             | [src/authentication/useAuthCallback.ts:88](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/authentication/useAuthCallback.ts#L88) |
+| <a id="invoke"></a> `invoke`       | (...`args`: `A`) => `void` | -             | [src/authentication/useAuthCallback.ts:85](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/authentication/useAuthCallback.ts#L85) |
+| <a id="isloading"></a> `isLoading` | `boolean`                  | -             | [src/authentication/useAuthCallback.ts:87](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/authentication/useAuthCallback.ts#L87) |
+| <a id="result"></a> `result`       | `null` \| `R`              | value         | [src/authentication/useAuthCallback.ts:86](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/authentication/useAuthCallback.ts#L86) |
 
 ## Example
 

@@ -4,7 +4,7 @@
 
 > **useDoc**\<`T`, `R`\>(`pathOrRef`: `string` \| `DocumentReference`\<`R`\>, `options`?: \{ `app`: `string` \| `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): [`RefResult`](../wiki/Interface.RefResult)\<`T`, `DocumentSnapshot`\<`T`\>\>
 
-Defined in: [src/firestore/useDoc.ts:59](https://github.com/jaycsantos/mini-usefirebase/blob/56242b40058a5f59fdd04c9e077dd6d913734627/src/firestore/useDoc.ts#L59)
+Defined in: [src/firestore/useDoc.ts:58](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/firestore/useDoc.ts#L58)
 
 Hook to fetch or subscribe to a Firestore document.
 
@@ -23,10 +23,10 @@ Internally uses [useDocRef](../wiki/Function.useDocRef) to memoize the DocumentR
 | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | `pathOrRef`          | `string` \| `DocumentReference`\<`R`\>                                                                                                                   | String path to the document or a DocumentReference                                           |
 | `options`?           | \{ `app`: `string` \| `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \} | Hook options                                                                                 |
-| `options.app`?       | `string` \| `FirebaseApp`                                                                                                                                | The Firebase application instance or name of the app                                         |
+| `options.app`?       | `string` \| `FirebaseApp`                                                                                                                                | Firebase App instance or app name                                                            |
 | `options.cache`?     | [`RefCache`](../wiki/Enumeration.RefCache)                                                                                                                    | The cache strategy to use for listening or fetching Firestore data. Defaults to "liveServer" |
 | `options.converter`? | `FirestoreDataConverter`\<`T`\>                                                                                                                          | Data converter for the document reference.                                                   |
-| `options.db`?        | `Firestore`                                                                                                                                              | The Firestore instance                                                                       |
+| `options.db`?        | `Firestore`                                                                                                                                              | Firestore instance                                                                           |
 
 ## Returns
 
@@ -34,8 +34,8 @@ Internally uses [useDocRef](../wiki/Function.useDocRef) to memoize the DocumentR
 
 Object containing:
 
-- `snapshot` - The Firestore QuerySnapshot
-- `data` - Array of document data
+- `snapshot` - Memoized firestore DocumentSnapshot
+- `data` - document data getter
 - `isLoading` - Loading state
 - `error` - Any error that occurred
 - `retry()` - A function to retry the operation

@@ -2,7 +2,7 @@
 
 # Function: FirebaseAppContext()
 
-> **FirebaseAppContext**(`props`: `ProviderProps`\<`null` \| \{ `app`: `string` \| `FirebaseApp`; \}\>): `ReactNode`
+> **FirebaseAppContext**(`props`: `ProviderProps`\<`null` \| `Required`\<\{ `app`: `string` \| `FirebaseApp`; \}\>\>): `ReactNode`
 
 Defined in: node_modules/@types/react/index.d.ts:561
 
@@ -12,9 +12,9 @@ available to all child components.
 
 ## Parameters
 
-| Parameter | Type                                                                 |
-| --------- | -------------------------------------------------------------------- |
-| `props`   | `ProviderProps`\<`null` \| \{ `app`: `string` \| `FirebaseApp`; \}\> |
+| Parameter | Type                                                                               |
+| --------- | ---------------------------------------------------------------------------------- |
+| `props`   | `ProviderProps`\<`null` \| `Required`\<\{ `app`: `string` \| `FirebaseApp`; \}\>\> |
 
 ## Returns
 

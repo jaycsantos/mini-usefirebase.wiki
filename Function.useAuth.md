@@ -2,18 +2,19 @@
 
 # Function: useAuth()
 
-> **useAuth**(`options`?: \{ `app`: `string` \| `FirebaseApp`; \}): `Auth`
+> **useAuth**(`options`?: \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; \}): `Auth`
 
-Defined in: [src/authentication/useAuth.ts:35](https://github.com/jaycsantos/mini-usefirebase/blob/56242b40058a5f59fdd04c9e077dd6d913734627/src/authentication/useAuth.ts#L35)
+Defined in: [src/authentication/useAuth.ts:35](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/authentication/useAuth.ts#L35)
 
 A hook that provides access to Firebase Authentication.
 
 ## Parameters
 
-| Parameter      | Type                                    | Description                                                            |
-| -------------- | --------------------------------------- | ---------------------------------------------------------------------- |
-| `options`?     | \{ `app`: `string` \| `FirebaseApp`; \} | Optional configuration object that can include a Firebase App instance |
-| `options.app`? | `string` \| `FirebaseApp`               | The Firebase application instance or name of the app                   |
+| Parameter       | Type                                                    | Description                       |
+| --------------- | ------------------------------------------------------- | --------------------------------- |
+| `options`?      | \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; \} |                                   |
+| `options.app`?  | `string` \| `FirebaseApp`                               | Firebase App instance or app name |
+| `options.auth`? | `Auth`                                                  | Auth instance                     |
 
 ## Returns
 

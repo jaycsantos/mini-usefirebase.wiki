@@ -4,7 +4,7 @@
 
 > **useColl**\<`T`, `R`\>(`pathOrQuery`: `string` \| `Query`\<`R`\>, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: \{ `app`: `string` \| `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \}): [`RefResult`](../wiki/Interface.RefResult)\<`T`[], `QuerySnapshot`\<`T`\>\>
 
-Defined in: [src/firestore/useColl.ts:87](https://github.com/jaycsantos/mini-usefirebase/blob/56242b40058a5f59fdd04c9e077dd6d913734627/src/firestore/useColl.ts#L87)
+Defined in: [src/firestore/useColl.ts:87](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/firestore/useColl.ts#L87)
 
 Hook to fetch or subscribe to a Firestore collection or Query.
 
@@ -24,10 +24,10 @@ Internally uses [useCollRef](../wiki/Function.useCollRef) to memoize the Query r
 | `pathOrQuery`        | `string` \| `Query`\<`R`\>                                                                                                                               | Collection path string or a Firestore Query                                                  |
 | `constraints`?       | `QueryConstraint` \| `QueryConstraint`[]                                                                                                                 | Single or an array of query constraints                                                      |
 | `options`?           | \{ `app`: `string` \| `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `db`: `Firestore`; \} | Hook options                                                                                 |
-| `options.app`?       | `string` \| `FirebaseApp`                                                                                                                                | The Firebase application instance or name of the app                                         |
+| `options.app`?       | `string` \| `FirebaseApp`                                                                                                                                | Firebase App instance or app name                                                            |
 | `options.cache`?     | [`RefCache`](../wiki/Enumeration.RefCache)                                                                                                                    | The cache strategy to use for listening or fetching Firestore data. Defaults to "liveServer" |
 | `options.converter`? | `FirestoreDataConverter`\<`T`\>                                                                                                                          | Data converter for the document reference.                                                   |
-| `options.db`?        | `Firestore`                                                                                                                                              | The Firestore instance                                                                       |
+| `options.db`?        | `Firestore`                                                                                                                                              | Firestore instance                                                                           |
 
 ## Returns
 
@@ -35,7 +35,7 @@ Internally uses [useCollRef](../wiki/Function.useCollRef) to memoize the Query r
 
 Object containing:
 
-- `snapshot` - The Firestore QuerySnapshot
+- `snapshot` - Memoized firestore QuerySnapshot. But each QueryDocumentSnapshot is not memoized.
 - `data` - Array of document data
 - `isLoading` - Loading state
 - `error` - Any error that occurred
