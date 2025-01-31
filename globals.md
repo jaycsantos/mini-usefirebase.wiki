@@ -1,4 +1,4 @@
-# mini-usefirebase v0.3.1
+# mini-usefirebase v0.4.1
 
 ## Firebase
 

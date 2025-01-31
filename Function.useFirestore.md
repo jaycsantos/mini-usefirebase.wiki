@@ -2,19 +2,19 @@
 
 # Function: useFirestore()
 
-> **useFirestore**(`options`?: \{ `app`: `string` \| `FirebaseApp`; `db`: `Firestore`; \}): `Firestore`
+> **useFirestore**(`options`?: \{ `app`: `string` \| `FirebaseApp`; `firestore`: `Firestore`; \}): `Firestore`
 
-Defined in: [src/firestore/useFirestore.ts:24](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/firestore/useFirestore.ts#L24)
+Defined in: [src/firestore/useFirestore.ts:24](https://github.com/jaycsantos/mini-usefirebase/blob/129e56362f86bf1bb626b32535cff1709d99955f/src/firestore/useFirestore.ts#L24)
 
 React hook to initialize and access Firebase Firestore
 
 ## Parameters
 
-| Parameter      | Type                                                       | Description                       |
-| -------------- | ---------------------------------------------------------- | --------------------------------- |
-| `options`?     | \{ `app`: `string` \| `FirebaseApp`; `db`: `Firestore`; \} | Optional configuration object     |
-| `options.app`? | `string` \| `FirebaseApp`                                  | Firebase App instance or app name |
-| `options.db`?  | `Firestore`                                                | Firestore instance                |
+| Parameter            | Type                                                              | Description                       |
+| -------------------- | ----------------------------------------------------------------- | --------------------------------- |
+| `options`?           | \{ `app`: `string` \| `FirebaseApp`; `firestore`: `Firestore`; \} |                                   |
+| `options.app`?       | `string` \| `FirebaseApp`                                         | Firebase App instance or app name |
+| `options.firestore`? | `Firestore`                                                       | Firestore instance                |
 
 ## Returns
 
@@ -25,8 +25,7 @@ The [Firestore](https://firebase.google.com/docs/reference/js/firebase.firestore
 ## Example
 
 ```tsx
-const getDb = useFirestore();
-const db = getDb();
+const firestore = useFirestore();
 ```
 
 ## Remarks

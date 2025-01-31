@@ -2,9 +2,9 @@
 
 # Function: useAggr()
 
-> **useAggr**\<`T`\>(`query`: `Query`, `aggregate`: `T`): [`RefResult`](../wiki/Interface.RefResult)\<`AggregateSpecData`\<`T`\>, `AggregateQuerySnapshot`\<`T`\>\>
+> **useAggr**\<`T`\>(`query`: `null` \| `Query`, `aggregate`: `T`): [`RefResult`](../wiki/Interface.RefResult)\<`AggregateSpecData`\<`T`\>, `AggregateQuerySnapshot`\<`T`\>\>
 
-Defined in: [src/firestore/useAggr.ts:49](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/firestore/useAggr.ts#L49)
+Defined in: [src/firestore/useAggr.ts:49](https://github.com/jaycsantos/mini-usefirebase/blob/129e56362f86bf1bb626b32535cff1709d99955f/src/firestore/useAggr.ts#L49)
 
 Hook to retrieve aggregate data from a Firestore query.
 
@@ -16,10 +16,10 @@ Hook to retrieve aggregate data from a Firestore query.
 
 ## Parameters
 
-| Parameter   | Type    | Description                                               |
-| ----------- | ------- | --------------------------------------------------------- |
-| `query`     | `Query` | The Firestore query to aggregate data from                |
-| `aggregate` | `T`     | The aggregate specification defining what data to collect |
+| Parameter   | Type              | Description                                               |
+| ----------- | ----------------- | --------------------------------------------------------- |
+| `query`     | `null` \| `Query` | The Firestore query to aggregate data from                |
+| `aggregate` | `T`               | The aggregate specification defining what data to collect |
 
 ## Returns
 

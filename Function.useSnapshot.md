@@ -2,9 +2,9 @@
 
 # Function: useSnapshot()
 
-> **useSnapshot**\<`T`\>(`snapshot`: `T`): `T`
+> **useSnapshot**\<`T`\>(`snapshot`: `null` \| `T`): `T` \| `null`
 
-Defined in: [src/firestore/useSnapshot.ts:50](https://github.com/jaycsantos/mini-usefirebase/blob/dedbc9f451563c4fc6fe894a3a9647431e731a15/src/firestore/useSnapshot.ts#L50)
+Defined in: [src/firestore/useSnapshot.ts:50](https://github.com/jaycsantos/mini-usefirebase/blob/129e56362f86bf1bb626b32535cff1709d99955f/src/firestore/useSnapshot.ts#L50)
 
 Utility hook that compares Firestore document snapshots using the `snapshotEqual` function.
 This hook helps prevent unnecessary re-renders when working with Firestore snapshots.
@@ -17,13 +17,13 @@ This hook helps prevent unnecessary re-renders when working with Firestore snaps
 
 ## Parameters
 
-| Parameter  | Type | Description                                |
-| ---------- | ---- | ------------------------------------------ |
-| `snapshot` | `T`  | The Firestore document snapshot to compare |
+| Parameter  | Type          | Description                                |
+| ---------- | ------------- | ------------------------------------------ |
+| `snapshot` | `null` \| `T` | The Firestore document snapshot to compare |
 
 ## Returns
 
-`T`
+`T` \| `null`
 
 A memoized version of the snapshot that only changes when the snapshot content changes
 
