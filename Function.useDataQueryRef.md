@@ -4,7 +4,7 @@
 
 > **useDataQueryRef**(`pathOrRef`: `null` \| `string` \| `Query`, `constraints`: `QueryConstraint` \| `QueryConstraint`[], `options`?: \{ `app`: `string` \| `FirebaseApp`; `database`: `string` \| `Database`; \}): `null` \| `Query`
 
-Defined in: [src/database/useDataQueryRef.ts:34](https://github.com/jaycsantos/mini-usefirebase/blob/2190991fc3eeedf92144a36f0e9a15ad3a55c5a2/src/database/useDataQueryRef.ts#L34)
+Defined in: [src/database/useDataQueryRef.ts:34](https://github.com/jaycsantos/mini-usefirebase/blob/55c0d106250c824a0939982e5f2868901760a80f/src/database/useDataQueryRef.ts#L34)
 
 Hook to obtain a Firebase Database Query with filter/limit constraints.
 

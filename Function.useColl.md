@@ -4,7 +4,7 @@
 
 > **useColl**\<`T`, `R`\>(`pathOrQuery`: `null` \| `string` \| `Query`\<`R`\>, `constraints`?: `QueryConstraint` \| `QueryConstraint`[], `options`?: \{ `app`: `string` \| `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `firestore`: `Firestore`; \}): [`RefResult`](../wiki/Interface.RefResult)\<`T`[], `QuerySnapshot`\<`T`\>\>
 
-Defined in: [src/firestore/useColl.ts:87](https://github.com/jaycsantos/mini-usefirebase/blob/2190991fc3eeedf92144a36f0e9a15ad3a55c5a2/src/firestore/useColl.ts#L87)
+Defined in: [src/firestore/useColl.ts:87](https://github.com/jaycsantos/mini-usefirebase/blob/55c0d106250c824a0939982e5f2868901760a80f/src/firestore/useColl.ts#L87)
 
 Hook to fetch or subscribe to a Firestore collection or Query.
 

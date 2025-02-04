@@ -4,7 +4,7 @@
 
 > **useSnapshot**\<`T`\>(`snapshot`: `null` \| `T`): `T` \| `null`
 
-Defined in: [src/firestore/useSnapshot.ts:50](https://github.com/jaycsantos/mini-usefirebase/blob/2190991fc3eeedf92144a36f0e9a15ad3a55c5a2/src/firestore/useSnapshot.ts#L50)
+Defined in: [src/firestore/useSnapshot.ts:50](https://github.com/jaycsantos/mini-usefirebase/blob/55c0d106250c824a0939982e5f2868901760a80f/src/firestore/useSnapshot.ts#L50)
 
 Utility hook that compares Firestore document snapshots using the `snapshotEqual` function.
 This hook helps prevent unnecessary re-renders when working with Firestore snapshots.
