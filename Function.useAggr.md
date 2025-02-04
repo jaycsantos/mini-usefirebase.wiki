@@ -4,7 +4,7 @@
 
 > **useAggr**\<`T`\>(`query`: `null` \| `Query`, `aggregate`: `T`): [`RefResult`](../wiki/Interface.RefResult)\<`AggregateSpecData`\<`T`\>, `AggregateQuerySnapshot`\<`T`\>\>
 
-Defined in: [src/firestore/useAggr.ts:49](https://github.com/jaycsantos/mini-usefirebase/blob/129e56362f86bf1bb626b32535cff1709d99955f/src/firestore/useAggr.ts#L49)
+Defined in: [src/firestore/useAggr.ts:49](https://github.com/jaycsantos/mini-usefirebase/blob/2190991fc3eeedf92144a36f0e9a15ad3a55c5a2/src/firestore/useAggr.ts#L49)
 
 Hook to retrieve aggregate data from a Firestore query.
 

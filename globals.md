@@ -1,4 +1,4 @@
-# mini-usefirebase v0.4.1
+# mini-usefirebase v0.5.0
 
 ## Firebase
 
@@ -18,6 +18,20 @@
 - [useAuthCallback](../wiki/Function.useAuthCallback)
 - [useAuthState](../wiki/Function.useAuthState)
 - [useAuthUserCallback](../wiki/Function.useAuthUserCallback)
+
+## Database
+
+### Hooks
+
+- [useData](../wiki/Function.useData)
+- [useDatabase](../wiki/Function.useDatabase)
+- [useDataChild](../wiki/Function.useDataChild)
+- [useDataQueryRef](../wiki/Function.useDataQueryRef)
+- [useDataRef](../wiki/Function.useDataRef)
+
+### Interfaces
+
+- [DataOptions](../wiki/Interface.DataOptions)
 
 ## Firestore
 
