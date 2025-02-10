@@ -1,4 +1,4 @@
-# mini-usefirebase v0.5.1
+# mini-usefirebase v0.6.0
 
 ## Firebase
 
@@ -18,6 +18,13 @@
 - [useAuthCallback](../wiki/Function.useAuthCallback)
 - [useAuthState](../wiki/Function.useAuthState)
 - [useAuthUserCallback](../wiki/Function.useAuthUserCallback)
+
+## CloudFunctions
+
+### Hooks
+
+- [useFunction](../wiki/Function.useFunction)
+- [useFunctions](../wiki/Function.useFunctions)
 
 ## Database
 

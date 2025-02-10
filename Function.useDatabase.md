@@ -4,7 +4,7 @@
 
 > **useDatabase**(`options`?: \{ `app`: `string` \| `FirebaseApp`; `database`: `string` \| `Database`; \}): `Database`
 
-Defined in: [src/database/useDatabase.ts:27](https://github.com/jaycsantos/mini-usefirebase/blob/55c0d106250c824a0939982e5f2868901760a80f/src/database/useDatabase.ts#L27)
+Defined in: [src/database/useDatabase.ts:27](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/database/useDatabase.ts#L27)
 
 Hook to get Firebase Realtime Database instance
 

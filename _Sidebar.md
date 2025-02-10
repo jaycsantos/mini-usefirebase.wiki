@@ -12,6 +12,11 @@
 - [useAuthState](../wiki/Function.useAuthState)
 - [useAuthUserCallback](../wiki/Function.useAuthUserCallback)
 
+### CloudFunctions
+
+- [useFunction](../wiki/Function.useFunction)
+- [useFunctions](../wiki/Function.useFunctions)
+
 ### Database
 
 - [DataOptions](../wiki/Interface.DataOptions)

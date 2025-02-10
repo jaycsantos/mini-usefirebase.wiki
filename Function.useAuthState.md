@@ -4,7 +4,7 @@
 
 > **useAuthState**(`options`?: \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; `onChange`: (`user`: `null` \| `User`) => `void` \| `Promise`\<`void`\>; \}): `AsyncUser`
 
-Defined in: [src/authentication/useAuthState.ts:39](https://github.com/jaycsantos/mini-usefirebase/blob/55c0d106250c824a0939982e5f2868901760a80f/src/authentication/useAuthState.ts#L39)
+Defined in: [src/authentication/useAuthState.ts:39](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/authentication/useAuthState.ts#L39)
 
 A hook that provides the current authenticated user state.
 

@@ -4,7 +4,7 @@
 
 > **useDataChild**(`pathOrRef`: `null` \| `string` \| `DatabaseReference` \| `Query`, `options`: \{ `app`: `string` \| `FirebaseApp`; `database`: `string` \| `Database`; `onAdd`: (`snapshot`: `DataSnapshot`, `previousChildName`?: `null` \| `string`) => `void`; `onChange`: (`snapshot`: `DataSnapshot`, `previousChildName`?: `null` \| `string`) => `void`; `onError`: (`e`: `unknown`) => `void`; `onMove`: (`snapshot`: `DataSnapshot`, `previousChildName`?: `null` \| `string`) => `void`; `onRemove`: (`snapshot`: `DataSnapshot`) => `void`; \}): `void`
 
-Defined in: [src/database/useDataChild.ts:55](https://github.com/jaycsantos/mini-usefirebase/blob/55c0d106250c824a0939982e5f2868901760a80f/src/database/useDataChild.ts#L55)
+Defined in: [src/database/useDataChild.ts:55](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/database/useDataChild.ts#L55)
 
 A hook to monitor child events on a Firebase Realtime Database reference.
 
