@@ -2,7 +2,7 @@
 
 # Interface: DataOptions
 
-Defined in: [src/database/types.ts:31](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/database/types.ts#L31)
+Defined in: [src/database/types.ts:31](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/database/types.ts#L31)
 
 Options for related Realtime Database hooks.
 DataOptions<T>
@@ -15,6 +15,6 @@ DataOptions<T>
 
 | Property                          | Modifier   | Type                      | Description                                                | Defined in                                                                                                                                         |
 | --------------------------------- | ---------- | ------------------------- | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <a id="app"></a> `app?`           | `public`   | `string` \| `FirebaseApp` | Firebase App instance or app name                          | [src/common/types.ts:16](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/common/types.ts#L16)     |
-| <a id="database"></a> `database?` | `public`   | `string` \| `Database`    | firebase database instance to use or database url          | [src/database/types.ts:11](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/database/types.ts#L11) |
+| <a id="app"></a> `app?`           | `public`   | `string` \| `FirebaseApp` | Firebase App instance or app name                          | [src/common/types.ts:16](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/common/types.ts#L16)     |
+| <a id="database"></a> `database?` | `public`   | `string` \| `Database`    | firebase database instance to use or database url          | [src/database/types.ts:11](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/database/types.ts#L11) |
 | <a id="onlyonce"></a> `onlyOnce?` | `readonly` | `boolean`                 | Whether to remove the listener after its first invocation. | node_modules/@firebase/database/dist/public.d.ts:409                                                                                               |

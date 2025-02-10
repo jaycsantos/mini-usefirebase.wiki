@@ -4,7 +4,7 @@
 
 > **useAuth**(`options`?: \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; \}): `Auth`
 
-Defined in: [src/authentication/useAuth.ts:35](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/authentication/useAuth.ts#L35)
+Defined in: [src/authentication/useAuth.ts:35](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/authentication/useAuth.ts#L35)
 
 A hook that provides access to Firebase Authentication.
 

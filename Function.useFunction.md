@@ -4,7 +4,7 @@
 
 > **useFunction**\<`RequestData`, `ResponseData`, `StreamData`\>(`nameOrUrl`: `null` \| `string`, `options`?: \{ `app`: `string` \| `FirebaseApp`; `functions`: `Functions`; `limitedUseAppCheckTokens`: `boolean`; `onStream`: `null` \| (`data`: `Awaited`\<`StreamData`\>) => `void`; `regionOrCustomDomain`: `string`; `timeout`: `number`; \}): \{ `error`: `null` \| `Error`; `invoke`: (`data`?: `null` \| `RequestData`) => `void`; `isLoading`: `boolean`; `result`: `null` \| `ResponseData`; `stream`: (`data`?: `null` \| `RequestData`) => `void`; \}
 
-Defined in: [src/functions/useFunction.ts:39](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/functions/useFunction.ts#L39)
+Defined in: [src/functions/useFunction.ts:39](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/functions/useFunction.ts#L39)
 
 A React hook that provides an interface to call Firebase Cloud Functions.
 
@@ -43,11 +43,11 @@ An object containing:
 
 | Name                               | Type                                         | Defined in                                                                                                                                                       |
 | ---------------------------------- | -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <a id="error"></a> `error`         | `null` \| `Error`                            | [src/functions/useFunction.ts:97](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/functions/useFunction.ts#L97) |
-| <a id="invoke"></a> `invoke`       | (`data`?: `null` \| `RequestData`) => `void` | [src/functions/useFunction.ts:48](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/functions/useFunction.ts#L48) |
-| <a id="isloading"></a> `isLoading` | `boolean`                                    | [src/functions/useFunction.ts:97](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/functions/useFunction.ts#L97) |
-| <a id="result"></a> `result`       | `null` \| `ResponseData`                     | [src/functions/useFunction.ts:97](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/functions/useFunction.ts#L97) |
-| <a id="stream"></a> `stream`       | (`data`?: `null` \| `RequestData`) => `void` | [src/functions/useFunction.ts:49](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/functions/useFunction.ts#L49) |
+| <a id="error"></a> `error`         | `null` \| `Error`                            | [src/functions/useFunction.ts:97](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/functions/useFunction.ts#L97) |
+| <a id="invoke"></a> `invoke`       | (`data`?: `null` \| `RequestData`) => `void` | [src/functions/useFunction.ts:48](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/functions/useFunction.ts#L48) |
+| <a id="isloading"></a> `isLoading` | `boolean`                                    | [src/functions/useFunction.ts:97](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/functions/useFunction.ts#L97) |
+| <a id="result"></a> `result`       | `null` \| `ResponseData`                     | [src/functions/useFunction.ts:97](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/functions/useFunction.ts#L97) |
+| <a id="stream"></a> `stream`       | (`data`?: `null` \| `RequestData`) => `void` | [src/functions/useFunction.ts:49](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/functions/useFunction.ts#L49) |
 
 ## Example
 

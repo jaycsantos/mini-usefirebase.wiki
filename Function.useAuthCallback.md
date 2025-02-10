@@ -4,7 +4,7 @@
 
 > **useAuthCallback**\<`R`, `A`\>(`callback`: (`auth`: `Auth`, ...`args`: `A`) => `R` \| `PromiseLike`\<`R`\>, `options`?: \{ `app`: `string` \| `FirebaseApp`; `auth`: `Auth`; `onResult`: (`result`: `undefined` \| `R`, `error`?: `unknown`) => `void`; \}): \{ `error`: `null` \| `Error`; `invoke`: (...`args`: `A`) => `void`; `isLoading`: `boolean`; `result`: `null` \| `R`; \}
 
-Defined in: [src/authentication/useAuthCallback.ts:56](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/authentication/useAuthCallback.ts#L56)
+Defined in: [src/authentication/useAuthCallback.ts:56](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/authentication/useAuthCallback.ts#L56)
 
 A hook that wraps Firebase Auth operations with state management and error handling.
 
@@ -41,10 +41,10 @@ An object containing:
 
 | Name                               | Type                       | Default value | Defined in                                                                                                                                                                         |
 | ---------------------------------- | -------------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <a id="error"></a> `error`         | `null` \| `Error`          | -             | [src/authentication/useAuthCallback.ts:88](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/authentication/useAuthCallback.ts#L88) |
-| <a id="invoke"></a> `invoke`       | (...`args`: `A`) => `void` | -             | [src/authentication/useAuthCallback.ts:85](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/authentication/useAuthCallback.ts#L85) |
-| <a id="isloading"></a> `isLoading` | `boolean`                  | -             | [src/authentication/useAuthCallback.ts:87](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/authentication/useAuthCallback.ts#L87) |
-| <a id="result"></a> `result`       | `null` \| `R`              | value         | [src/authentication/useAuthCallback.ts:86](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/authentication/useAuthCallback.ts#L86) |
+| <a id="error"></a> `error`         | `null` \| `Error`          | -             | [src/authentication/useAuthCallback.ts:88](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/authentication/useAuthCallback.ts#L88) |
+| <a id="invoke"></a> `invoke`       | (...`args`: `A`) => `void` | -             | [src/authentication/useAuthCallback.ts:85](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/authentication/useAuthCallback.ts#L85) |
+| <a id="isloading"></a> `isLoading` | `boolean`                  | -             | [src/authentication/useAuthCallback.ts:87](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/authentication/useAuthCallback.ts#L87) |
+| <a id="result"></a> `result`       | `null` \| `R`              | value         | [src/authentication/useAuthCallback.ts:86](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/authentication/useAuthCallback.ts#L86) |
 
 ## Example
 

@@ -4,7 +4,7 @@
 
 > **useDocRef**\<`T`, `R`\>(`refOrPath`: `null` \| `string` \| `DocumentReference`\<`R`\>, `options`?: \{ `app`: `string` \| `FirebaseApp`; `cache`: [`RefCache`](../wiki/Enumeration.RefCache); `converter`: `FirestoreDataConverter`\<`T`\>; `firestore`: `Firestore`; \}): `DocumentReference`\<`T`\> \| `null`
 
-Defined in: [src/firestore/useDocRef.ts:42](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/firestore/useDocRef.ts#L42)
+Defined in: [src/firestore/useDocRef.ts:42](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/firestore/useDocRef.ts#L42)
 
 Hook for creating and memoizing Firestore DocumentReferences.
 

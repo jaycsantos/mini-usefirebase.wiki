@@ -4,7 +4,7 @@
 
 > **useData**(`pathOrRef`: `null` \| `string` \| `DatabaseReference` \| `Query`, `options`?: \{ `app`: `string` \| `FirebaseApp`; `database`: `string` \| `Database`; `onlyOnce`: `boolean`; \}): \{ `error`: `null` \| `Error`; `isLoading`: `boolean`; `retry`: () => `void`; `snapshot`: `null` \| `DataSnapshot`; \}
 
-Defined in: [src/database/useData.ts:31](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/database/useData.ts#L31)
+Defined in: [src/database/useData.ts:31](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/database/useData.ts#L31)
 
 Hook to retrieve and subscribe to a Firebase Realtime Database object value.
 
@@ -31,10 +31,10 @@ An object containing:
 
 | Name                               | Type                     | Defined in                                                                                                                                             |
 | ---------------------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <a id="error"></a> `error`         | `null` \| `Error`        | [src/database/useData.ts:60](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/database/useData.ts#L60) |
-| <a id="isloading"></a> `isLoading` | `boolean`                | [src/database/useData.ts:60](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/database/useData.ts#L60) |
-| <a id="retry"></a> `retry`         | () => `void`             | [src/database/useData.ts:60](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/database/useData.ts#L60) |
-| <a id="snapshot"></a> `snapshot`   | `null` \| `DataSnapshot` | [src/database/useData.ts:60](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/database/useData.ts#L60) |
+| <a id="error"></a> `error`         | `null` \| `Error`        | [src/database/useData.ts:60](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/database/useData.ts#L60) |
+| <a id="isloading"></a> `isLoading` | `boolean`                | [src/database/useData.ts:60](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/database/useData.ts#L60) |
+| <a id="retry"></a> `retry`         | () => `void`             | [src/database/useData.ts:60](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/database/useData.ts#L60) |
+| <a id="snapshot"></a> `snapshot`   | `null` \| `DataSnapshot` | [src/database/useData.ts:60](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/database/useData.ts#L60) |
 
 ## Example
 

@@ -4,7 +4,7 @@
 
 > **useFunctions**(`options`?: \{ `app`: `string` \| `FirebaseApp`; `functions`: `Functions`; `regionOrCustomDomain`: `string`; \}): `Functions`
 
-Defined in: [src/functions/useFunctions.ts:27](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/functions/useFunctions.ts#L27)
+Defined in: [src/functions/useFunctions.ts:27](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/functions/useFunctions.ts#L27)
 
 Hook to get Firebase Functions instance
 
@@ -29,7 +29,7 @@ Firebase Functions instance
 const functions = useFunctions();
 ```
 
-With a custom database URL
+With a custom region
 
 ```typescript
 const functions = useFunctions({ regionOrCustomDomain: 'us-central1' });

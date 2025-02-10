@@ -4,7 +4,7 @@
 
 > **useDataRef**(`refOrPath`: `null` \| `string` \| `DatabaseReference` \| `Query`, `options`?: \{ `app`: `string` \| `FirebaseApp`; `database`: `string` \| `Database`; \}): `DatabaseReference` \| `Query` \| `null`
 
-Defined in: [src/database/useDataRef.ts:23](https://github.com/jaycsantos/mini-usefirebase/blob/e657a8958573346755610c31b967617639e39457/src/database/useDataRef.ts#L23)
+Defined in: [src/database/useDataRef.ts:23](https://github.com/jaycsantos/mini-usefirebase/blob/dc048b334cbfd46c07da8b629f4017ec2795645e/src/database/useDataRef.ts#L23)
 
 Hook to obtain a Firebase Database Reference or Query instance.
 
